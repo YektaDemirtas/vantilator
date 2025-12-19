@@ -1,0 +1,29 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "C:\\Users\\Yekta\\esp\\v5.4\\esp-idf",
+  "idf.toolsPathWin": "C:\\Users\\Yekta\\.espressif",
+  "idf.pythonInstallPath": "C:\\Users\\Yekta\\.espressif\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "clangd.path": "C:\\Users\\Yekta\\.espressif\\tools\\esp-clang\\esp-18.1.2_20240912\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=C:\\Users\\Yekta\\.espressif\\tools\\xtensa-esp-elf\\esp-14.2.0_20250730\\xtensa-esp-elf\\bin\\xtensa-esp32s3-elf-gcc.exe",
+    "--compile-commands-dir=c:\\Users\\Yekta\\Desktop\\ESP-IDF\\gatt_security_server\\build"
+  ],
+  "idf.flashType": "UART",
+  "idf.portWin": "COM5",
+  "files.associations": {
+    "ble.h": "c",
+    "sdkconfig.h": "c",
+    "example_ble_sec_gatts_demo.h": "c",
+    "cjson.h": "c",
+    "cstdint": "c",
+    "stdbool.h": "c",
+    "mqtt_client.h": "c"
+  }
+}
